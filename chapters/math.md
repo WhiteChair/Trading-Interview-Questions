@@ -10,6 +10,8 @@ A good way to practice your basic arithmetic skills is to visit [zetamac](https:
 prompts you simple math problems quickly. Your goal is to answer as many problems as you can quickly. Notice that
 because they don't penalize you for inputting wrong answers, try to not guess your answers.
 
+Another free browser drill for timed arithmetic, with a 120-second Zetamac-style mode, is [Fermi](https://www.fermi-calc.xyz/zetamac).
+
 One thing I hope you notice is that as you try to get faster at these simple math problems, you will start noticing
 tricks. Of course, you can just search how to do certain tricks, e.g. what the *11 trick is or how to add something
 in the form of 97 + 45 = (100 - 3) + 45 = 142, but I would highly recommend trying to figure out what tricks
